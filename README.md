@@ -37,7 +37,7 @@ Builder with 9+ years in Financial Services, specializing in Applied Agentic AI.
 
 ### 🚀 Recent Projects
 
-#### [Production Decision Engine (LOS)](https://github.com/ujjalcal/los) ![GitHub stars](https://img.shields.io/github/stars/ujjalcal/los?style=social)
+#### [Precedent Decision Engine (LOS)](https://github.com/ujjalcal/los) ![GitHub stars](https://img.shields.io/github/stars/ujjalcal/los?style=social)
 A neuro-symbolic agentic harness for mortgage workflows — deterministic rules engines + LLM reasoning to automate loan origination decisions with full compliance auditability. Every decision recorded with lineage, building institutional knowledge like case law for underwriting.
 
 #### [Title Review](https://github.com/ujjalcal/title-review) ![GitHub stars](https://img.shields.io/github/stars/ujjalcal/title-review?style=social)
