@@ -7,7 +7,7 @@ Builder with 9+ years in Financial Services, specializing in Applied Agentic AI.
 ### 👤 About Me
 
 [![Email](https://img.shields.io/badge/Email-ujjal.b%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ujjal.b@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ujjal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ujjalb)
 
 ### 💼 Professional Experience
 
