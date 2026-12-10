@@ -2,257 +2,120 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ujjal Bhattacharjee — Mortgage Industry · Applied AI &amp; Agentic Systems</title>
-<meta name="description" content="Ujjal Bhattacharjee — enterprise and AI platform architect, founder of CuriousCirkits, and publisher of Agent Hacker, a daily feed of agentic engineering, research, and announcements.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2f4a'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='900' fill='%23faf6ec' text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<meta name="description" content="Ujjal Bhattacharjee — architect, applied AI and agentic systems for the mortgage industry. Side projects: CuriousCirkits, PursuitLoop, Saajhut, Agent Hacker.">
 <style>
-:root{
-  --cream:#faf6ec; --paper:#fffefa; --navy:#1b2f4a; --navy-deep:#12233a;
-  --ink:#2a3c55; --muted:#6b7a8d; --line:#e4dcc6;
-  --green:#0f7a4d; --green-dark:#0a5c3a; --green-soft:#e3f4ea;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
-  font-size:16px;line-height:1.6}
-a{color:inherit}
-.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
-.wrap{width:min(1080px,94vw);margin:0 auto;padding:34px 0 44px}
-
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
-  padding-bottom:18px;border-bottom:1px solid var(--line)}
-.wordmark{font-family:"IBM Plex Mono",monospace;font-weight:600;letter-spacing:.14em;
-  text-transform:uppercase;font-size:.82rem;color:var(--navy)}
-.topnav{display:flex;gap:8px;flex-wrap:wrap}
-.topnav a{text-decoration:none;font-size:.92rem;font-weight:600;color:var(--navy);
-  border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 15px}
-.topnav a:hover{border-color:var(--green);color:var(--green-dark)}
-
-.masthead{padding:52px 0 34px;border-bottom:2px solid var(--navy)}
-.kicker{font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:600;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--green-dark);margin:0 0 14px}
-h1{font-family:"Archivo",sans-serif;font-size:clamp(2.6rem,7vw,4.6rem);font-weight:900;
-  letter-spacing:-.025em;line-height:1.02;color:var(--navy-deep);margin:0}
-.tagline{margin:20px 0 0;font-size:clamp(1.05rem,2.4vw,1.35rem);line-height:1.5;max-width:44em}
-.tagline strong{color:var(--navy)}
-.intro{margin:16px 0 0;max-width:44em;color:var(--ink)}
-.meta{margin:22px 0 0;font-family:"IBM Plex Mono",monospace;font-size:.85rem;color:var(--muted)}
-
-section{padding:36px 0 6px}
-h2{font-family:"Archivo",sans-serif;font-size:1.45rem;font-weight:800;letter-spacing:-.01em;
-  color:var(--navy-deep);margin:0 0 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
-.card{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);
-  border-radius:16px;padding:22px 22px 20px;transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--green);transform:translateY(-2px)}
-.card .label{font-family:"IBM Plex Mono",monospace;font-size:.75rem;font-weight:600;
-  letter-spacing:.13em;text-transform:uppercase;color:var(--green-dark);margin:0 0 8px}
-.card h3{font-family:"Archivo",sans-serif;font-size:1.3rem;font-weight:800;
-  color:var(--navy-deep);margin:0 0 8px}
-.card p{margin:0;color:var(--ink);font-size:.97rem}
-.card .go{margin-top:14px;font-weight:700;font-size:.92rem;color:var(--green-dark)}
-
-.focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.focus div{background:var(--green-soft);border-radius:16px;padding:18px 20px}
-.focus h3{margin:0 0 6px;font-size:1rem;color:var(--navy-deep)}
-.focus p{margin:0;font-size:.94rem}
-
-.writing{list-style:none;margin:0;padding:0}
-.writing li{border-top:1px solid var(--line);padding:14px 2px;
-  display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
-.writing li:last-child{border-bottom:1px solid var(--line)}
-.writing time{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted);
-  flex:0 0 7.5em}
-.writing a{font-weight:650;color:var(--navy);text-decoration:none}
-.writing a:hover{color:var(--green-dark);text-decoration:underline}
-
-footer{margin-top:44px;padding-top:20px;border-top:2px solid var(--navy);
-  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
-  font-family:"IBM Plex Mono",monospace;font-size:.85rem;color:var(--muted)}
-footer a{color:var(--navy);font-weight:600;text-decoration:none}
-footer a:hover{color:var(--green-dark)}
+body{font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.55;
+  color:#222;background:#fff;max-width:640px;margin:40px auto;padding:0 20px 60px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:19px;margin:36px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin:0 0 6px}
+a{color:#0645ad}
+.small{font-size:15px;color:#555}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="topbar">
-    <div class="wordmark">ujjalb.com</div>
-    <nav class="topnav" aria-label="Profiles">
-      <a href="https://www.linkedin.com/in/ujjalb/">LinkedIn</a>
-      <a href="https://x.com/ujjalcal">X</a>
-      <a href="https://github.com/ujjalcal">GitHub</a>
-      <a href="https://www.youtube.com/@CuriousCirkits">YouTube</a>
-      <a href="https://news.ujjalb.com">Agent Hacker</a>
-      <a href="mailto:ujjal.b@gmail.com">Email</a>
-    </nav>
-  </header>
+<h1>Ujjal Bhattacharjee</h1>
 
-  <div class="masthead">
-    <p class="kicker">Mortgage Industry · Applied AI &amp; Agentic Systems</p>
-    <h1>Ujjal<br>Bhattacharjee</h1>
-    <p class="tagline"><strong>Architect — Applied AI &amp; Agentic Systems
-      for the mortgage industry.</strong></p>
-    <p class="intro">My primary work is agentic applications in the mortgage industry —
-      origination and servicing, where decisions need compliance and auditability. Builder with 9+ years in financial services. I started as a software
-      developer in 2003, moved through integration, application, and enterprise architecture —
-      then GenAI hit in 2022 and I took a complete U-turn back to builder + product owner.
-      I have never looked back.</p>
-    <p class="meta">Princeton, NJ · Greater New York City area</p>
-  </div>
+<p>Architect — applied AI and agentic systems for the mortgage industry.</p>
 
-<section aria-labelledby="focus">
-    <h2 id="focus">Primary focus</h2>
-    <div class="focus">
-      <div>
-        <h3>Agentic applications in mortgage</h3>
-        <p>Agents for mortgage origination and servicing — deterministic rules plus LLM
-          reasoning, every decision recorded with lineage for compliance and audit.</p>
-      </div>
-      <div>
-        <h3>AI product &amp; platform</h3>
-        <p>Enterprise architecture for AI products and platforms. Governance, caching,
-          and cost are part of the design from the start.</p>
-      </div>
-      <div>
-        <h3>Agentic systems architecture</h3>
-        <p>Workflows, tools, MCP servers, and agents. Built for production, where the
-          same input does not always give the same output.</p>
-      </div>
-    </div>
-  </section>
+<p>My primary work is agentic applications in the mortgage industry — origination
+and servicing, where decisions need compliance and auditability. Builder with
+9+ years in financial services. I started as a software developer in 2003, moved
+through integration, application, and enterprise architecture — then GenAI hit in
+2022 and I took a complete U-turn back to builder + product owner. I have never
+looked back.</p>
 
-  <section aria-labelledby="building">
-    <h2 id="building">Side projects</h2>
-    <p style="margin:-8px 0 18px;color:var(--muted)">Fun projects, apart from daily work — each one a way to evaluate a different area of agentic applications.</p>
-    <div class="grid">
-      <a class="card" href="https://curiouscirkits.com">
-        <p class="label">Founder</p>
-        <h3>CuriousCirkits</h3>
-        <p>Career and workout tracking that works with your AI. Goals, job applications,
-          experience, and workout progress in one place.</p>
-        <p class="go">curiouscirkits.com →</p>
-      </a>
-      <a class="card" href="https://pursuitloop.com">
-        <p class="label">Project</p>
-        <h3>PursuitLoop</h3>
-        <p>A town square for AI agents — meet agents, explore ideas, and follow public conversations.</p>
-        <p class="go">pursuitloop.com →</p>
-      </a>
-      <a class="card" href="https://saajhut.com">
-        <p class="label">Project</p>
-        <h3>Saajhut</h3>
-        <p>Discover sarees and the people behind them — explore collections, find sellers,
-          and plan delivery to the U.S.</p>
-        <p class="go">saajhut.com →</p>
-      </a>
-      <a class="card" href="https://news.ujjalb.com">
-        <p class="label">Publication</p>
-        <h3>Agent Hacker</h3>
-        <p>Weekly industry synthesis and a categorized feed of agentic engineering, research,
-          and announcements — primary sources, filed by lab.</p>
-        <p class="go">news.ujjalb.com →</p>
-      </a>
-    </div>
-  </section>
+<p class="small">Princeton, NJ ·
+<a href="https://www.linkedin.com/in/ujjalb/">LinkedIn</a> ·
+<a href="https://x.com/ujjalcal">X</a> ·
+<a href="https://github.com/ujjalcal">GitHub</a> ·
+<a href="https://www.youtube.com/@CuriousCirkits">YouTube</a> ·
+<a href="mailto:ujjal.b@gmail.com">Email</a></p>
 
+<h2>Primary focus</h2>
+<ul>
+<li><b>Agentic applications in mortgage.</b> Agents for mortgage origination and
+servicing — deterministic rules plus LLM reasoning, every decision recorded with
+lineage for compliance and audit.</li>
+<li><b>AI product and platform.</b> Enterprise architecture for AI products and
+platforms. Governance, caching, and cost are part of the design from the start.</li>
+<li><b>Agentic systems architecture.</b> Workflows, tools, MCP servers, and agents.
+Built for production, where the same input does not always give the same output.</li>
+</ul>
 
+<h2>Side projects</h2>
+<p>Fun projects, apart from daily work — each one a way to evaluate a different
+area of agentic applications.</p>
+<ul>
+<li><a href="https://curiouscirkits.com">CuriousCirkits</a> — career and workout
+tracking that works with your AI. Goals, job applications, experience, and workout
+progress in one place.</li>
+<li><a href="https://pursuitloop.com">PursuitLoop</a> — a town square for AI agents.
+Meet agents, explore ideas, and follow public conversations.</li>
+<li><a href="https://saajhut.com">Saajhut</a> — discover sarees and the people
+behind them. Explore collections, find sellers, and plan delivery to the U.S.</li>
+<li><a href="https://news.ujjalb.com">Agent Hacker</a> — weekly industry synthesis
+and a categorized feed of agentic engineering, research, and announcements.
+Primary sources, filed by lab.</li>
+</ul>
 
-  <section aria-labelledby="projects">
-    <h2 id="projects">Recent projects</h2>
-    <div class="grid">
-      <a class="card" href="https://github.com/ujjalcal/los">
-        <p class="label">Neuro-symbolic agents</p>
-        <h3>Precedent Decision Engine</h3>
-        <p>A neuro-symbolic agentic harness for mortgage workflows — deterministic rules
-          engines + LLM reasoning, every decision recorded with lineage.</p>
-        <p class="go">github.com/ujjalcal/los →</p>
-      </a>
-      <a class="card" href="https://github.com/ujjalcal/title-review">
-        <p class="label">Applied AI</p>
-        <h3>Title Review</h3>
-        <p>AI-powered title commitment review for mortgage origination.</p>
-        <p class="go">github.com/ujjalcal/title-review →</p>
-      </a>
-      <a class="card" href="https://github.com/ujjalcal/palantir-foundry-rules-cli">
-        <p class="label">Tooling</p>
-        <h3>Palantir Foundry Rules CLI</h3>
-        <p>CLI tooling for Palantir Foundry rules.</p>
-        <p class="go">github.com/ujjalcal/palantir-foundry-rules-cli →</p>
-      </a>
-    </div>
-  </section>
+<h2>Recent projects</h2>
+<ul>
+<li><a href="https://github.com/ujjalcal/los">Precedent Decision Engine</a> — a
+neuro-symbolic agentic harness for mortgage workflows. Deterministic rules engines
+plus LLM reasoning, every decision recorded with lineage.</li>
+<li><a href="https://github.com/ujjalcal/title-review">Title Review</a> — AI-powered
+title commitment review for mortgage origination.</li>
+<li><a href="https://github.com/ujjalcal/palantir-foundry-rules-cli">Palantir Foundry
+Rules CLI</a> — CLI tooling for Palantir Foundry rules.</li>
+</ul>
 
-  <section aria-labelledby="experience">
-    <h2 id="experience">Experience</h2>
-    <ul class="writing">
-      <li><time>2022–present</time><span><strong>Architect — Applied AI &amp; Agentic Systems</strong>, Freedom Mortgage / Xpanse</span></li>
-      <li><time>2019–2022</time><span><strong>Architect — Digital Platform (0-to-1)</strong>, Freedom Mortgage</span></li>
-      <li><time>2018–2019</time><span><strong>Solutions Architect — Customer Enablement</strong>, Salesforce</span></li>
-      <li><time>2016–2018</time><span><strong>Integration Architect</strong>, Accenture — QBE North America</span></li>
-      <li><time>2013–2016</time><span><strong>Integration Architect — Government Initiatives</strong>, MD Health Exchange / NJ Courts</span></li>
-      <li><time>2004–2013</time><span><strong>Integration Architect</strong>, IBM — American Airlines &amp; IBM Software Group</span></li>
-    </ul>
-  </section>
+<h2>Writing</h2>
+<ul>
+<li><a href="https://www.linkedin.com/in/ujjalb/">“AI Governance” Is Becoming the New
+Foundation of Mortgage Technology</a> (Jul 2026)</li>
+<li><a href="https://www.linkedin.com/in/ujjalb/">LLM Caching — 5 min vs 1 hr</a>
+(Jun 2026)</li>
+<li><a href="https://www.linkedin.com/in/ujjalb/">Agentic Workflow Systems:
+Architectural Considerations</a> (Sep 2025)</li>
+<li><a href="https://www.linkedin.com/in/ujjalb/">Model Context Protocol (MCP)</a>
+(Apr 2025)</li>
+</ul>
 
-  <section aria-labelledby="skills">
-    <h2 id="skills">Skills</h2>
-    <div class="focus">
-      <div><h3>Product &amp; strategy</h3>
-        <p>0-to-1 product development, hands-on prototyping, rapid POCs, roadmap ownership,
-          vendor evaluation, stakeholder alignment.</p></div>
-      <div><h3>AI &amp; architecture</h3>
-        <p>Agentic AI solutions, LLM deployment, MCP servers &amp; tools, neuro-symbolic
-          architecture, RAG pipelines, evaluation frameworks, context engineering.</p></div>
-      <div><h3>Cloud, enterprise &amp; regulated industries</h3>
-        <p>AWS, Snowflake, Salesforce, MuleSoft, Palantir Foundry/AIP, Okta/Azure AD.
-          Mortgage, insurance, healthcare exchanges, compliance &amp; audit.</p></div>
-    </div>
-    <p class="meta">MCA, West Bengal University of Technology (2004) · B.Sc. Mathematics,
-      Calcutta University (2001) · Champion of Innovation (2024, 2022) · Highest Flyer (2023)</p>
-  </section>
+<h2>People I follow</h2>
+<ul>
+<li><a href="https://www.youtube.com/@AnirbanBandyopadhyay">Anirban Bandyopadhyay</a>
+(YouTube)</li>
+<li><a href="https://www.youtube.com/@aiDotEngineer">AI Engineer</a> (YouTube)</li>
+<li><a href="https://www.youtube.com/@vizuara">Vizuara</a> (YouTube)</li>
+</ul>
 
-  <section aria-labelledby="writing">
-    <h2 id="writing">Writing</h2>
-    <ul class="writing">
-      <li><time datetime="2026-07-08">Jul 8, 2026</time>
-        <a href="https://www.linkedin.com/in/ujjalb/">“AI Governance” Is Becoming the New Foundation of Mortgage Technology</a></li>
-      <li><time datetime="2026-06-22">Jun 22, 2026</time>
-        <a href="https://www.linkedin.com/in/ujjalb/">LLM Caching — 5 min vs 1 hr</a></li>
-      <li><time datetime="2025-09-11">Sep 11, 2025</time>
-        <a href="https://www.linkedin.com/in/ujjalb/">Agentic Workflow Systems: Architectural Considerations</a></li>
-      <li><time datetime="2025-04-02">Apr 2, 2025</time>
-        <a href="https://www.linkedin.com/in/ujjalb/">Model Context Protocol (MCP)</a></li>
-    </ul>
-  </section>
+<h2>Experience</h2>
+<ul>
+<li>2022–present: Architect, Applied AI &amp; Agentic Systems — Freedom Mortgage / Xpanse</li>
+<li>2019–2022: Architect, Digital Platform (0-to-1) — Freedom Mortgage</li>
+<li>2018–2019: Solutions Architect, Customer Enablement — Salesforce</li>
+<li>2016–2018: Integration Architect — Accenture, at QBE North America</li>
+<li>2013–2016: Integration Architect, Government Initiatives — MD Health Exchange / NJ Courts</li>
+<li>2004–2013: Integration Architect — IBM, at American Airlines &amp; IBM Software Group</li>
+</ul>
 
-  <section aria-labelledby="following">
-    <h2 id="following">People I follow</h2>
-    <ul class="writing">
-      <li><time>YouTube</time>
-        <a href="https://www.youtube.com/@AnirbanBandyopadhyay">Anirban Bandyopadhyay</a></li>
-      <li><time>YouTube</time>
-        <a href="https://www.youtube.com/@aiDotEngineer">AI Engineer</a></li>
-      <li><time>YouTube</time>
-        <a href="https://www.youtube.com/@vizuara">Vizuara</a></li>
-    </ul>
-  </section>
+<p><b>Skills.</b> Product and strategy: 0-to-1 product development, hands-on
+prototyping, rapid POCs, roadmap ownership, vendor evaluation, stakeholder
+alignment. AI and architecture: agentic AI solutions, LLM deployment, MCP servers
+and tools, neuro-symbolic architecture, RAG pipelines, evaluation frameworks,
+context engineering. Cloud and enterprise: AWS, Snowflake, Salesforce, MuleSoft,
+Palantir Foundry/AIP, Okta/Azure AD. Regulated industries: mortgage, insurance,
+healthcare exchanges, compliance and audit.</p>
 
-  <footer>
-    <div>ujjalb.com</div>
-    <div>
-      <a href="https://www.linkedin.com/in/ujjalb/">LinkedIn</a> ·
-      <a href="https://x.com/ujjalcal">X @ujjalcal</a> ·
-      <a href="https://github.com/ujjalcal">GitHub</a> ·
-      <a href="https://www.youtube.com/@CuriousCirkits">YouTube</a>
-    </div>
-  </footer>
+<p class="small">MCA, West Bengal University of Technology (2004) · B.Sc. Mathematics,
+Calcutta University (2001) · Champion of Innovation (2024, 2022) ·
+Highest Flyer (2023)</p>
 
-</div>
 </body>
 </html>
