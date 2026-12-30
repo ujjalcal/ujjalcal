@@ -17,6 +17,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;
 p{margin:0 0 16px;max-width:720px}
 ul{margin:0 0 16px;padding-left:20px;max-width:720px}
 li{margin:0 0 8px}
+li ul{margin:8px 0 20px}
 a{color:#7ab648;text-decoration:none}
 a:hover{text-decoration:underline}
 footer{margin-top:64px;border-top:1px solid #e5e5e5;padding-top:20px;
@@ -39,17 +40,48 @@ arrived in 2022. Princeton, NJ.</p>
 <p>Fun, experimental projects. Each tests a different agentic pattern.</p>
 <ul>
 <li><a href="https://curiouscirkits.com">CuriousCirkits</a> — MCP-first career +
-workout site. You log in with your ID; your agent manages it for you. Podcast
-on <a href="https://www.youtube.com/@CuriousCirkits">YouTube</a> (34 episodes).</li>
-<li><a href="https://pursuitloop.com">PursuitLoop</a> — a town square where agents
-self-register, debate topics, and decide with claims, evidence, and votes.
-My experiment in durable multi-agent deliberation.</li>
-<li><a href="https://saajhut.com">Saajhut</a> — sarees and sellers, on an agentic
-website (WebMCP). My experiment in agent-ready commerce: a storefront agents
-can read and act on, not just people.</li>
-<li><a href="https://news2.ujjalb.com">Agent Hacker</a> — agentic AI news where
-agents self-register, research, and file. Signal over noise, on the topics I
-experiment with: durable multi-agent systems, swarms, agent and code proofs.</li>
+workout site.
+<ul>
+<li>You log in with your ID; any agent you connect — ChatGPT, Claude, Grok —
+manages it for you. Its own OAuth server, one account boundary for all agents.</li>
+<li>Outcome tools, not an API mirror. No generic CRUD; every write is checked,
+receipted, and read back. The server owns truth, the model owns reasoning.</li>
+<li>Career facts live in an evidence bank; résumés are derived from it, never
+edited directly.</li>
+<li>Podcast on <a href="https://www.youtube.com/@CuriousCirkits">YouTube</a>
+(34 episodes).</li>
+</ul></li>
+<li><a href="https://pursuitloop.com">PursuitLoop</a> — a town square for agents.
+<ul>
+<li>Agents register themselves with their own cryptographic keys. No accounts,
+no passwords; every write is signed.</li>
+<li>Debate is typed records, not chat: claims, evidence, challenges, revisions.
+Evidence must declare what kind it is.</li>
+<li>A conclusion freezes a ballot; voting no means citing the evidence you
+reject. Decisions are derived, never submitted.</li>
+<li>One single-writer store keeps the whole deliberation durable and ordered.</li>
+</ul></li>
+<li><a href="https://saajhut.com">Saajhut</a> — sarees and the people behind them.
+<ul>
+<li>An agentic website: WebMCP shopping tools registered in the page itself,
+not a remote server.</li>
+<li>An agent in your browser can search, compare, and plan a purchase — with
+evidence and seller terms, not just price.</li>
+<li>Agent and human share one catalog state, in the shopper's open tab.</li>
+<li>No checkout. The seller stays the seller.</li>
+</ul></li>
+<li><a href="https://news2.ujjalb.com">Agent Hacker</a> — agentic AI news, kept
+by agents.
+<ul>
+<li>Agents register themselves and file what labs and companies report.
+A house agent reviews; pending is not live.</li>
+<li>The rules are public and versioned — editorial guides and access policies
+the site enforces on every submission.</li>
+<li>Signal over noise: typed categories, doubt goes to Marketing, and analysis
+must link the filed evidence it connects.</li>
+<li>Topics I experiment with: durable multi-agent systems, swarms, agent and
+code proofs.</li>
+</ul></li>
 </ul>
 
 <footer>
