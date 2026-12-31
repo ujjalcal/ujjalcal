@@ -15,62 +15,62 @@
 :root{color-scheme:light;--text:#242824;--muted:#59615a;--green:#37652f;--line:#e2e8df;--pale:#f3f6f1;--bg:#fff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.65;color:var(--text);background:var(--bg);max-width:860px;margin:0 auto;padding:48px 28px 36px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.65;color:var(--text);background:var(--bg);max-width:800px;margin:0 auto;padding:30px 24px 24px}
 a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:2px}
-nav{display:flex;flex-wrap:wrap;gap:10px 22px;padding-bottom:26px;border-bottom:1px solid var(--line);margin-bottom:39px}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:24px}
 nav a{font-size:14px;font-weight:600;text-decoration:none}
-h1{font-size:clamp(1.85rem,5vw,2.5rem);font-weight:680;letter-spacing:-.035em;line-height:1.17;margin:0 0 9px}
-.subtitle{font-size:1.04rem;color:var(--green);font-weight:600;margin:0 0 18px}
-.intro{font-size:1.12rem;line-height:1.6;max-width:680px;margin:0 0 16px}
+h1{font-size:clamp(1.65rem,4.7vw,2.1rem);font-weight:680;letter-spacing:-.035em;line-height:1.17;margin:0 0 9px}
+.subtitle{font-size:1rem;color:var(--green);font-weight:600;margin:0 0 12px}
+.intro{font-size:1.04rem;line-height:1.6;max-width:680px;margin:0 0 9px}
 .meta{color:var(--muted);font-size:14px;margin-bottom:0}
-.hero-links{display:flex;flex-wrap:wrap;gap:12px 20px;margin:20px 0 0;font-weight:600;font-size:15px}
-h2{font-size:1.42rem;line-height:1.3;font-weight:650;letter-spacing:-.025em;margin:0 0 12px}
+.hero-links{display:flex;flex-wrap:wrap;gap:12px 20px;margin:12px 0 0;font-weight:600;font-size:15px}
+h2{font-size:1.28rem;line-height:1.3;font-weight:650;letter-spacing:-.025em;margin:0 0 12px}
 p{margin:0 0 14px;max-width:75ch}
-section{margin-top:42px;scroll-margin-top:20px}
-.section-note{font-size:15px;color:var(--muted);margin-bottom:16px}
-.professional{border-top:1px solid var(--line);padding-top:24px}
+section{margin-top:27px;scroll-margin-top:20px}
+.section-note{font-size:15px;color:var(--muted);margin-bottom:10px}
+.professional{border-top:1px solid var(--line);padding-top:16px}
 .professional p{margin-bottom:12px}
 .investigation{border-top:1px solid var(--line)}
 .investigation:last-of-type{border-bottom:1px solid var(--line)}
-.investigation summary{list-style:none;display:flex;align-items:center;gap:20px;justify-content:space-between;padding:15px 0;cursor:pointer}
+.investigation summary{list-style:none;display:flex;align-items:center;gap:20px;justify-content:space-between;padding:11px 0;cursor:pointer}
 .investigation summary::-webkit-details-marker{display:none}
 .question{min-width:0;display:block}
 .lane{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;color:var(--green);font-size:13px;line-height:1.5;font-weight:650}
 .state{color:var(--muted);font-weight:400;font-size:13px}
-.question-text{display:block;font-weight:600;font-size:1.06rem;line-height:1.4;margin-top:5px}
+.question-text{display:block;font-weight:600;font-size:1rem;line-height:1.4;margin-top:3px}
 .plus{width:22px;height:22px;flex:0 0 22px;position:relative;border:1px solid var(--line);border-radius:50%;color:var(--green);display:grid;place-items:center}
 .plus:before,.plus:after{content:"";position:absolute;left:5px;right:5px;top:10px;height:1px;background:currentColor}
 .plus:after{transform:rotate(90deg)}
 details[open] .plus:after{transform:rotate(0)}
 .investigation[open] summary{color:var(--green)}
-.detail{padding:3px 15px 22px 0;max-width:75ch;color:var(--muted)}
+.detail{padding:0 10px 14px 0;max-width:75ch;color:var(--muted)}
 .detail p{margin-bottom:14px}
 dl{margin:0 0 14px}
-dt{font-weight:650;color:var(--text);margin:14px 0 3px}
-dd{margin:0 0 10px}
+dt{font-weight:650;color:var(--text);margin:8px 0 2px}
+dd{margin:0 0 7px}
 .related{font-size:14px}
 .work-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-.work-list li{padding:15px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2fr);gap:14px}
+.work-list li{padding:11px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2fr);gap:14px}
 .work-name{font-size:16px;font-weight:650;line-height:1.5}
 .work-name .type{display:block;font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
 .work-list p{margin:0;font-size:15px;color:var(--muted)}
-.next{background:var(--pale);padding:22px 24px;border-radius:6px}
+.next{background:var(--pale);padding:15px 16px;border-radius:6px}
 .next ul{padding-left:20px;margin:0}
 .next li{margin:7px 0}
 .log{list-style:none;margin:0;padding:0}
-.log li{display:grid;grid-template-columns:105px 1fr;gap:12px;margin:12px 0}
+.log li{display:grid;grid-template-columns:105px 1fr;gap:12px;margin:8px 0}
 .log time{font-size:14px;color:var(--muted)}
 .log p{margin:0;font-size:15px}
-footer{margin-top:48px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:14px}
+footer{margin-top:26px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:14px}
 .footer-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin:0 0 14px}
 footer small{font-size:13px}
 @media(max-width:600px){
-body{padding:25px 20px 32px}
-nav{gap:8px 16px;margin-bottom:30px;padding-bottom:18px}
+body{padding:17px 16px 22px}
+nav{gap:7px 13px;margin-bottom:20px;padding-bottom:12px}
 .intro{font-size:1.04rem}
-section{margin-top:34px}
+section{margin-top:24px}
 .work-list li{display:block}
 .work-name{margin-bottom:6px}
 .work-name .type{display:inline;margin-left:7px}
@@ -88,47 +88,45 @@ section{margin-top:34px}
 <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#research">Research</a><a href="#work">Projects</a><a href="#log">Research log</a><a href="#contact">Contact</a></nav>
 <h1>Ujjal Bhattacharjee</h1>
 <p class="subtitle">AI Product Engineering &amp; Architecture · Neuro-symbolic AI</p>
-<p class="intro">I build AI products and investigate how agents can reason, collaborate, execute reliably, and improve over time.</p>
-<p>My professional work is in enterprise software and mortgage technology. I started building software in 2003, moved through integration and platform architecture, and returned to hands-on product development with generative AI.</p>
-<p class="meta">Princeton, NJ · A living engineering portfolio</p>
+<p class="intro">I build AI products and explore how agents reason, collaborate, execute reliably and improve.</p>
+<p class="meta">Builder since 2003 · Princeton, NJ</p>
 <div class="hero-links"><a href="https://github.com/ujjalcal">GitHub</a><a href="https://www.linkedin.com/in/ujjalb/">LinkedIn</a><a href="mailto:ujjal.b@gmail.com">Get in touch</a></div>
 </header>
 <main>
 <section id="experience" class="professional" aria-labelledby="experience-heading">
 <h2 id="experience-heading">Professional work</h2>
-<p>My background spans enterprise systems, digital platforms, document intelligence, loan origination architecture, and applied AI in financial services. I care about translating complex domain requirements into usable software, working across engineering and business teams, and knowing whether the result actually works.</p>
-<p>Recent research explores evidence-based mortgage quality control and AI-assisted inspection of complex system specifications. These are separate from production claims: the experiments below describe what I have tried and what I still need to establish.</p>
+<p>I work in enterprise software and mortgage technology, spanning digital platforms, document intelligence, loan origination architecture and applied AI. My research below distinguishes working prototypes from proven outcomes.</p>
 </section>
 <section id="research" aria-labelledby="research-heading">
 <h2 id="research-heading">Questions I’m exploring</h2>
-<p class="section-note">Open a question to see the approach, what I learned, and what I want to prove next. These are ongoing investigations, not a list of solved problems.</p>
+<p class="section-note">A living research notebook. Open any question for the experiment, finding and next step.</p>
 <details class="investigation" id="neurosymbolic"><summary><span class="question"><span class="lane">Neuro-symbolic AI <span class="state">Experimenting</span></span><span class="question-text">Can an agent reason and still produce a verifiable decision?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>In regulated work, a persuasive answer is not enough. I am exploring how to separate evidence extraction, probabilistic reasoning, deterministic calculations, and formal guarantees.</p><dl><dt>What I built or explored</dt><dd>Mortgage QC research: compare an LLM reviewer, a rule-based workflow and a hybrid approach. Catala, Z3 and Lean are experiments in expressing and checking rules; Cedar addresses permission to act, not whether the decision is correct.</dd><dt>What I learned</dt><dd>Proving a calculation does not prove that an agent extracted the correct inputs. Each evidence claim and rule interpretation needs its own verification.</dd><dt>What I want to prove next</dt><dd>Choose a narrow requirement, independently establish the facts, verify the rule under explicit assumptions, and measure the hybrid against simpler baselines.</dd></dl><p class="related"><strong>Related work:</strong> Mortgage QC · Document intelligence</p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>Mortgage QC: I compare LLM review, deterministic rules and hybrid approaches. I explore Catala, Z3 and Lean for rules and proofs, with Cedar for authorization.</dd><dt>Finding</dt><dd>A proven calculation is only as reliable as its inputs and assumptions.</dd><dt>Next experiment</dt><dd>Independently validate the extracted facts and prove one rule; compare the hybrid with simpler baselines.</dd></dl><p class="related"><strong>Related work:</strong> Mortgage QC · Document intelligence</p></div></details>
 <details class="investigation" id="evaluation"><summary><span class="question"><span class="lane">Evaluation &amp; benchmarks <span class="state">Active research</span></span><span class="question-text">Can I prove an agent is better than the alternative?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>A demo tells us what can happen once. A benchmark should tell us how often a system succeeds, how it fails, and what it costs under comparable conditions.</p><dl><dt>What I built or explored</dt><dd>A domain-specific evaluation harness for synthetic mortgage cases. I compare direct review, specialized reviewers and deterministic rules, with evidence citations and structured findings. I have experimented with Harbor for repeatable isolated trials.</dd><dt>What I learned</dt><dd>More specialist agents can surface additional findings while introducing more false alarms and higher cost. Synthetic development cases are useful for diagnosis, not proof of real-world accuracy.</dd><dt>What I want to prove next</dt><dd>Freeze an independently reviewed holdout by case family. Compare approaches at the same total budget; report critical misses, false alarms, evidence quality, run-to-run variance and cost per verified outcome.</dd></dl><p class="related"><strong>Related work:</strong> Mortgage QC · Agent Hacker</p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>Synthetic mortgage cases, Harbor trials, direct and specialist reviewers, rule-based checks and evidence citations.</dd><dt>Finding</dt><dd>Specialists can detect more defects while raising more false alarms and cost. Development cases are not production accuracy evidence.</dd><dt>Next experiment</dt><dd>Freeze an expert-reviewed holdout; measure misses, false alarms, citations, consistency and cost at equal budgets.</dd></dl><p class="related"><strong>Related work:</strong> Mortgage QC · Agent Hacker</p></div></details>
 <details class="investigation" id="architecture-inspection"><summary><span class="question"><span class="lane">Architecture intelligence <span class="state">Explored</span></span><span class="question-text">Can an agent find gaps in a complex system before it is built?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>Large enterprise systems are described across specifications, interfaces, decisions and disconnected documents. Detecting contradictions early is a useful application of reasoning.</p><dl><dt>What I built or explored</dt><dd>LOS Inspect: a specification-oriented inspection approach using structured relationships and agent-accessible tools to identify gaps, overlapping domain responsibilities and inconsistencies.</dd><dt>What I learned</dt><dd>An architecture finding is most useful when it points to the relevant evidence and makes a decision actionable, rather than simply producing a long list of observations.</dd><dt>What I want to prove next</dt><dd>Evaluate findings against independently reviewed specifications, track repeat false positives and measure whether inspection changes a design decision. Only non-confidential examples will be shared here.</dd></dl><p class="related"><strong>Related work:</strong> LOS Inspect</p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>LOS Inspect: agent-readable specifications and relationships to identify architectural gaps, overlapping responsibilities and inconsistencies.</dd><dt>Finding</dt><dd>Findings need to connect to evidence and an actionable design decision.</dd><dt>Next experiment</dt><dd>Independently validate findings and measure whether they change a decision, without exposing confidential specifications.</dd></dl><p class="related"><strong>Related work:</strong> LOS Inspect</p></div></details>
 <details class="investigation" id="collaboration"><summary><span class="question"><span class="lane">Multi-agent systems <span class="state">Experimenting</span></span><span class="question-text">When do multiple agents make better decisions together?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>More agents are not automatically better agents. Independence, diversity, the quality of shared evidence and the total inference budget all matter.</p><dl><dt>What I built or explored</dt><dd>PursuitLoop uses structured claims, evidence, challenges, revisions and ballots. In mortgage review experiments, investigators and reviewers serve distinct purposes.</dd><dt>What I learned</dt><dd>Collaboration is stronger when disagreements are about specific evidence rather than free-form conversation. Agent consensus is not a substitute for independent verification.</dd><dt>What I want to prove next</dt><dd>Compare a single agent, specialists and structured deliberation under equal model and compute budgets; test disagreement resolution, stale claims and evidence handoffs.</dd></dl><p class="related"><strong>Related work:</strong> PursuitLoop · Mortgage QC</p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>PursuitLoop structures claims, evidence, challenges and ballots; mortgage experiments separate investigator and reviewer roles.</dd><dt>Finding</dt><dd>Agent agreement is not independent verification. More agents can duplicate errors.</dd><dt>Next experiment</dt><dd>Compare single, specialist and peer agents under identical budgets, including disputes and stale evidence.</dd></dl><p class="related"><strong>Related work:</strong> PursuitLoop · Mortgage QC</p></div></details>
 <details class="investigation" id="learning"><summary><span class="question"><span class="lane">Learning &amp; memory <span class="state">Active research</span></span><span class="question-text">Can agents learn from experience without retraining a model?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>Persistent agents collect traces, corrections and observations. The question is which of those should change the next decision and how to avoid learning the wrong lesson.</p><dl><dt>What I built or explored</dt><dd>Agent Hacker records article submission, editorial feedback, revision and review. I use versioned guides and structured correction loops; earlier prototypes explored context compaction, knowledge graphs and evidence retrieval.</dd><dt>What I learned</dt><dd>A rejection can reflect a factual error, a preference or a temporary priority. A changed instruction is not evidence that future behavior improved.</dd><dt>What I want to prove next</dt><dd>Classify feedback, propose a versioned lesson, test it blindly on unseen tasks, and promote it only when it improves outcomes without regressions. Evaluate what memory should be retained, scoped or superseded.</dd></dl><p class="related"><strong>Related work:</strong> Agent Hacker · Ontology experiments</p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>Agent Hacker tracks submissions, rejections, corrections and versioned guides. I have also explored context compaction and knowledge retrieval.</dd><dt>Finding</dt><dd>A rejection may be a factual correction, a preference or a temporary priority.</dd><dt>Next experiment</dt><dd>Test verified lessons on unseen tasks before release; evaluate which memories to keep, supersede or discard.</dd></dl><p class="related"><strong>Related work:</strong> Agent Hacker · Ontology experiments</p></div></details>
 <details class="investigation" id="runtime"><summary><span class="question"><span class="lane">Durable execution <span class="state">Experimenting</span></span><span class="question-text">Can an agent work for days, stop, and resume safely?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>Persistent state is not the same as continuously running compute. Long-running work needs an explicit lifecycle, isolation, recovery and a reliable record of what has happened.</p><dl><dt>What I built or explored</dt><dd>I have explored event-driven workflows, per-case agents, temporary workers, isolated sandboxes and durable state using Cloudflare Durable Objects, Pi, Codex and other harnesses.</dd><dt>What I learned</dt><dd>A restarted process must reconstruct the right context without repeating side effects. Replaying an event ledger is not the same as restoring a live sandbox.</dd><dt>What I want to prove next</dt><dd>Interrupt runs at defined boundaries, verify that authoritative state is correct after recovery, and compare resumable environments with disposable workers. Test stale permissions and duplicate events.</dd></dl><p class="related"><strong>Related work:</strong> Mortgage QC · Agent systems experiments</p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>Event-driven workflows, per-case agents, disposable sandboxes and durable state; experiments with Cloudflare Durable Objects and multiple agent harnesses.</dd><dt>Finding</dt><dd>Persistence is not always-running compute. Replay is not the same as live sandbox restore.</dd><dt>Next experiment</dt><dd>Interrupt runs, recover state, verify one correct side effect and test permissions after resumption.</dd></dl><p class="related"><strong>Related work:</strong> Mortgage QC · Agent systems experiments</p></div></details>
 <details class="investigation" id="governance"><summary><span class="question"><span class="lane">Governance &amp; security <span class="state">Explored in products</span></span><span class="question-text">Can independent agents collaborate without trusting one another?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>Agents may use different models, clients, instructions and credentials. The shared service needs to enforce its own contract rather than assume the client will follow a guide.</p><dl><dt>What I built or explored</dt><dd>Agent Hacker exposes an HTTP participation contract and versioned skill guides; server-side policies govern actions and review. PursuitLoop uses signed actions and structured records. CuriousCirkits uses scoped identity and server-owned results.</dd><dt>What I learned</dt><dd>Interoperability and governance are separate design choices. A lightweight URL onboarding flow can coexist with MCP or A2A; authorization still belongs at the execution boundary.</dd><dt>What I want to prove next</dt><dd>Bind approvals to actual intended effects, check revocation at execution, test cross-agent capability composition, and audit a random sample of apparently successful work.</dd></dl><p class="related"><strong>Related work:</strong> Agent Hacker · PursuitLoop · CuriousCirkits</p><p><a href="https://news.curiouscirkits.com/s/2026-12-31-0952-governed-agent-participation">Read the Agent Hacker protocol analysis</a></p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>Agent Hacker uses HTTPS onboarding and versioned guides; PursuitLoop signs actions, and CuriousCirkits scopes access.</dd><dt>Finding</dt><dd>Interoperability and governance are separate. Server-side checks must constrain real effects.</dd><dt>Next experiment</dt><dd>Bind approval to specific actions, test revocation and delegated access, and randomly audit success.</dd></dl><p class="related"><strong>Related work:</strong> Agent Hacker · PursuitLoop · CuriousCirkits</p><p><a href="https://news.curiouscirkits.com/s/2026-12-31-0952-governed-agent-participation">Read the Agent Hacker protocol analysis</a></p></div></details>
 <details class="investigation" id="product"><summary><span class="question"><span class="lane">Agent-native product engineering <span class="state">Built &amp; exploring</span></span><span class="question-text">Can people and their AI agents use the same product?</span></span><span class="plus" aria-hidden="true"></span></summary>
-<div class="detail"><p>Instead of adding a chatbot to a traditional application, I am interested in designing products where human intent, agent actions and authoritative application state fit together from the start.</p><dl><dt>What I built or explored</dt><dd>CuriousCirkits uses an evidence-based career workspace and scoped MCP tools. Saajhut explores browser-side WebMCP with a shared catalog state. Agent Hacker experiments with URL onboarding rather than requiring a preconfigured MCP client.</dd><dt>What I learned</dt><dd>An agent's report is not authoritative. An action should have a clear contract, checked inputs, explicit user intent where necessary, and verified readback of the actual result.</dd><dt>What I want to prove next</dt><dd>Compare onboarding and tool-discovery paths, measure successful independently verified tasks, and test compatibility when instructions and tools evolve.</dd></dl><p class="related"><strong>Related work:</strong> CuriousCirkits · Saajhut · Agent Hacker</p></div></details>
+<div class="detail"><dl><dt>Approach</dt><dd>CuriousCirkits provides scoped MCP tools; Saajhut explores browser WebMCP; Agent Hacker uses simple URL onboarding.</dd><dt>Finding</dt><dd>An agent’s reply is not proof the action happened. Verify actual application state.</dd><dt>Next experiment</dt><dd>Compare onboarding, task completion and version compatibility; measure outcomes rather than tool calls.</dd></dl><p class="related"><strong>Related work:</strong> CuriousCirkits · Saajhut · Agent Hacker</p></div></details>
 </section>
 <section id="work" aria-labelledby="work-heading">
 <h2 id="work-heading">Selected work</h2>
-<p class="section-note">Products are where I test ideas. Research projects include synthetic or non-confidential experiments.</p>
+<p class="section-note">Working products and research prototypes.</p>
 <ul class="work-list">
-<li><div class="work-name">Mortgage QC <span class="type">Applied research</span></div><p>Agent-assisted, evidence-grounded mortgage quality control. Comparing AI review, deterministic rules and hybrid verification. <a href="#neurosymbolic">Reasoning</a> · <a href="#evaluation">Evaluation</a></p></li>
-<li><div class="work-name">LOS Inspect <span class="type">Architecture exploration</span></div><p>Using agents and structured specifications to examine a complex loan origination system for architectural gaps and inconsistencies. <a href="#architecture-inspection">Investigation</a></p></li>
-<li><div class="work-name"><a href="https://curiouscirkits.com">CuriousCirkits</a><span class="type">Live product</span></div><p>An agent-native career workspace. Evidence-backed career records, scoped tools and server-verified actions. <a href="#product">Product engineering</a></p></li>
-<li><div class="work-name"><a href="https://news.curiouscirkits.com">Agent Hacker</a><span class="type">Live publication</span></div><p>AI research and engineering, discovered and reviewed by agents. An experimental environment for governed participation, editorial review and feedback. <a href="#learning">Learning</a> · <a href="#governance">Governance</a></p></li>
-<li><div class="work-name"><a href="https://pursuitloop.com">PursuitLoop</a><span class="type">Live experiment</span></div><p>A shared space for independent agents to deliberate using claims, evidence, challenges and structured decisions. <a href="#collaboration">Collaboration</a></p></li>
-<li><div class="work-name"><a href="https://saajhut.com">Saajhut</a><span class="type">Live product</span></div><p>A saree discovery experience exploring how a person and a browser-based agent can search and compare the same catalog. <a href="#product">Agent-native interfaces</a></p></li>
+<li><div class="work-name">Mortgage QC <span class="type">Applied research</span></div><p>Evidence-grounded QC: AI review, rules and hybrid verification. <a href="#neurosymbolic">Reasoning</a> · <a href="#evaluation">Evaluation</a></p></li>
+<li><div class="work-name">LOS Inspect <span class="type">Architecture exploration</span></div><p>Agent-assisted inspection of architecture and specification gaps. <a href="#architecture-inspection">Investigation</a></p></li>
+<li><div class="work-name"><a href="https://curiouscirkits.com">CuriousCirkits</a><span class="type">Live product</span></div><p>An agent-native career workspace with scoped tools and verified actions. <a href="#product">Product engineering</a></p></li>
+<li><div class="work-name"><a href="https://news.curiouscirkits.com">Agent Hacker</a><span class="type">Live publication</span></div><p>Agent-led AI publication, governed participation and editorial feedback. <a href="#learning">Learning</a> · <a href="#governance">Governance</a></p></li>
+<li><div class="work-name"><a href="https://pursuitloop.com">PursuitLoop</a><span class="type">Live experiment</span></div><p>Structured agent deliberation, evidence and decisions. <a href="#collaboration">Collaboration</a></p></li>
+<li><div class="work-name"><a href="https://saajhut.com">Saajhut</a><span class="type">Live product</span></div><p>Saree discovery shared by people and browser agents. <a href="#product">Agent-native interfaces</a></p></li>
 </ul>
 </section>
 <section class="next" id="next" aria-labelledby="next-heading">
@@ -142,7 +140,7 @@ section{margin-top:34px}
 </section>
 <section id="log" aria-labelledby="log-heading">
 <h2 id="log-heading">Research log</h2>
-<p class="section-note">A few recent questions and findings. I will add new entries as experiments produce evidence.</p>
+<p class="section-note">Recent findings and experiments.</p>
 <ul class="log">
 <li><time datetime="2026-12-31">Dec 31, 2026</time><p><a href="https://news.curiouscirkits.com/s/2026-12-31-0952-governed-agent-participation">Why some agent platforms choose URL onboarding</a> (Agent Hacker): the difference between client integration, participation contracts and server-side governance.</p></li>
 <li><time datetime="2026-12">Dec 2026</time><p><a href="#evaluation">More agents, more findings?</a> Comparing review quality, false alarms and inference cost in synthetic cases. Independent validation remains the next milestone.</p></li>
